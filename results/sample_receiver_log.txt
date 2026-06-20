@@ -1,0 +1,4 @@
+[RX] payload="node=LO53-A;seq=0;time_ms=2010;label=LO53 Practice" bytes=51 rssi=-42 dBm
+[RX] payload="node=LO53-A;seq=1;time_ms=4012;label=LO53 Practice" bytes=51 rssi=-43 dBm
+[RX] payload="node=LO53-A;seq=2;time_ms=6014;label=LO53 Practice" bytes=51 rssi=-45 dBm
+[RX] payload="node=LO53-A;seq=3;time_ms=8016;label=LO53 Practice" bytes=51 rssi=-46 dBm

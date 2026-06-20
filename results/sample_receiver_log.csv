@@ -1,0 +1,5 @@
+node,seq,sender_time_ms,label,bytes,rssi_dbm
+LO53-A,0,2010,LO53 Practice,51,-42
+LO53-A,1,4012,LO53 Practice,51,-43
+LO53-A,2,6014,LO53 Practice,51,-45
+LO53-A,3,8016,LO53 Practice,51,-46

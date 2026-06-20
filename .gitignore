@@ -1,0 +1,17 @@
+# Arduino build output
+build/
+.cache/
+
+# Local logs and generated files
+*.log
+*.tmp
+
+# OS / editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Python cache
+__pycache__/
+*.pyc
